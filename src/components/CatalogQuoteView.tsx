@@ -112,7 +112,7 @@ export const CatalogQuoteView: React.FC<CatalogQuoteViewProps> = ({
 
   const [payPix, setPayPix] = useState(true);
   const [payBoleto, setPayBoleto] = useState(true);
-  const [boletoInstallments, setBoletoInstallments] = useState(3);
+  const [boletoInstallments, setBoletoInstallments] = useState(8);
   const [payCard, setPayCard] = useState(true);
   const [cardInstallments, setCardInstallments] = useState(12);
   const [payFinancing, setPayFinancing] = useState(false);
@@ -518,7 +518,7 @@ export const CatalogQuoteView: React.FC<CatalogQuoteViewProps> = ({
         <label><input type="checkbox" checked={requireEntryFee} onChange={event => setRequireEntryFee(event.target.checked)} />Entrada <span className="ui-muted ml-auto text-xs">R$ 550,00</span></label>
         <label><input type="checkbox" checked={payPix} onChange={event => setPayPix(event.target.checked)} />Pix à vista</label>
         <div className="quote-option-row"><label><input type="checkbox" checked={payBoleto} onChange={event => setPayBoleto(event.target.checked)} />Boleto sem juros</label>
-          {payBoleto && <select aria-label="Parcelas no boleto" className="ui-input" value={boletoInstallments} onChange={event => setBoletoInstallments(Number(event.target.value))}>{[1,2,3].map(n => <option key={n} value={n}>{n}x</option>)}</select>}</div>
+          {payBoleto && <select aria-label="Parcelas no boleto" className="ui-input" value={boletoInstallments} onChange={event => setBoletoInstallments(Number(event.target.value))}>{[1,2,3,4,5,6,7,8].map(n => <option key={n} value={n}>{n}x</option>)}</select>}</div>
         <div className="quote-option-row"><label><input type="checkbox" checked={payCard} onChange={event => setPayCard(event.target.checked)} />Cartão sem juros</label>
           {payCard && <select aria-label="Parcelas no cartão" className="ui-input" value={cardInstallments} onChange={event => setCardInstallments(Number(event.target.value))}>{Array.from({length:12},(_,i) => i+1).map(n => <option key={n} value={n}>{n}x</option>)}</select>}</div>
         <label><input type="checkbox" checked={payFinancing} onChange={event => setPayFinancing(event.target.checked)} />Financiamento</label>
