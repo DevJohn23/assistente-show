@@ -4,6 +4,10 @@ Este documento mantém o histórico oficial de atualizações, funcionalidades c
 
 ---
 
+## 14/12/2026 — Padrão do boleto em 3x
+
+- Seleção inicial do boleto restaurada para 3x. Opções de 1 a 8 parcelas sem juros e cálculos existentes preservados. Publicação autorizada pelo usuário.
+
 ## 05/12/2026 — Boleto sem juros em até 8 parcelas
 
 - Seletor do orçamento ampliado de 1–3 para 1–8 parcelas, com 8x como valor inicial. Mensagem e proposta PDF continuam usando a quantidade selecionada e o saldo após entrada quando aplicável.

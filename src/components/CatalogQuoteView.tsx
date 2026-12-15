@@ -112,7 +112,7 @@ export const CatalogQuoteView: React.FC<CatalogQuoteViewProps> = ({
 
   const [payPix, setPayPix] = useState(true);
   const [payBoleto, setPayBoleto] = useState(true);
-  const [boletoInstallments, setBoletoInstallments] = useState(8);
+  const [boletoInstallments, setBoletoInstallments] = useState(3);
   const [payCard, setPayCard] = useState(true);
   const [cardInstallments, setCardInstallments] = useState(12);
   const [payFinancing, setPayFinancing] = useState(false);
